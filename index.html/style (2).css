@@ -1,0 +1,295 @@
+/* --- Global Reset & Premium Variable System --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Dark Slate Background */
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Premium Header Module --- */
+header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border-bottom: 2px solid #38bdf8; /* Cyber Blue Accent Line */
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #38bdf8;
+    font-size: 1.1rem;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* --- Structural Card Layouts --- */
+main {
+    margin: 40px auto;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #38bdf8;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 10px;
+}
+
+/* --- Job Experience Styling --- */
+.job h3 {
+    color: #ffffff;
+    font-size: 1.25rem;
+}
+
+.company {
+    display: inline-block;
+    color: #94a3b8;
+    font-weight: 600;
+    margin: 5px 0 15px 0;
+}
+
+ul {
+    margin-left: 20px;
+    color: #cbd5e1;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* --- Project Architecture --- */
+.project {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.project p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.project-card {
+    border-left: 4px solid #38bdf8;
+}
+
+/* --- Action Hyperlink Buttons --- */
+.portfolio-btn, .btn-link {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.portfolio-btn:hover, .btn-link:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* --- Ultimate Multi-Section Gallery Architecture (Fixed Layout) --- */
+.gallery-container {
+    margin-top: 30px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 25px;
+    width: 100%;
+}
+
+.gallery-container h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+}
+
+.gallery-subtext {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+/* Gallery Section Wrapper (Forces elements to flow vertically down) */
+.gallery-section {
+    display: block; /* 👈 Forces sections to stack one below another */
+    width: 100%;
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+/* Section Sub-headings */
+.section-title {
+    color: #38bdf8;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-left: 3px solid #38bdf8;
+    padding-left: 10px;
+}
+
+/* Image Grid System */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+/* Force Single Item Layout Like Macros to look sharp */
+.single-item-grid {
+    grid-template-columns: minmax(250px, 500px);
+}
+
+/* Custom Square Gallery Item Card */
+.gallery-item {
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 6px; /* Clean crisp square design with slight modern radius */
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+    border-color: #38bdf8;
+}
+
+/* Image Controller */
+.gallery-pic {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: cover; /* Keeps dimensions stable and readable */
+    display: block;
+}
+
+/* --- Footer Configuration --- */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #64748b;
+    border-top: 1px solid #334155;
+    font-size: 0.9rem;
+}
+/* --- Technical Skills Matrix Styling --- */
+.skills-card {
+    border-top: 3px solid #38bdf8; /* Cyber Blue Top Accent Line */
+}
+
+.skills-intro {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+/* Skills Grid Controller */
+.skills-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+/* Individual Skill Boxes */
+.skills-category-box {
+    background-color: #0f172a; /* Inner Dark Slate Box */
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 22px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skills-category-box:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8; /* Cyber Blue glow on hover */
+}
+
+/* Category Headers styling */
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #1e293b;
+    padding-bottom: 8px;
+}
+
+.category-icon {
+    font-size: 1.3rem;
+}
+
+.skills-category-box h3 {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+/* Inside Lists Formatting */
+.skills-list {
+    list-style-type: none; /* Removes default dots */
+    margin-left: 0;
+}
+
+.skills-list li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+/* Custom Professional Square Bullets */
+.skills-list li::before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    color: #38bdf8; /* Cyber Blue bullet pointer */
+    font-size: 1rem;
+}
+
+.skills-list li strong {
+    color: #38bdf8; /* Highlights core skill terms keywords */
+    font-weight: 500;
+}
